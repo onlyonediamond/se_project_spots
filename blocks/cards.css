@@ -1,5 +1,5 @@
 .cards {
-
+  padding: 20px 0;
 }
 
 .cards__list {
@@ -8,5 +8,6 @@
   margin: 0;
   display: grid;
   grid-template-columns: repeat(auto-fit, 413px);
+  gap: 20px 40px;
 }
 
